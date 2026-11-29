@@ -5539,5 +5539,30 @@
       "web"
     ],
     "created_at": "2019-04-08T16:36:25Z"
+  },
+  "yetone/magpie": {
+    "first_seen": "2026-11-29",
+    "stars": 43178,
+    "summary": "Magpie unifies all your AI subscriptions and API keys into one shared pool, letting any agent you use access any model you've paid for—no more plan lock-in or wasted credits sitting idle on unused platforms. It's the smart gateway that makes your scattered AI investments actually work together seamlessly across ChatGPT, Claude, Gemini, and dozens of other agents.",
+    "image": "https://raw.githubusercontent.com/yetone/magpie/main/site/public/img/sponsor-aigocode-readme.png",
+    "language": "Go",
+    "topics": [
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "deepseek",
+      "gemini-cli",
+      "github-copilot",
+      "glm",
+      "kimi",
+      "linux",
+      "llm",
+      "llm-gateway",
+      "macos",
+      "windows"
+    ],
+    "created_at": "2026-09-23T16:22:35Z"
   }
 }
