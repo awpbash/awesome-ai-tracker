@@ -5,7 +5,7 @@
       "author": "Qwen",
       "company": "Qwen (Alibaba)",
       "last_modified": "2026-11-20T06:46:42.000Z",
-      "downloads": 904656,
+      "downloads": 895574,
       "likes": 534,
       "pipeline_tag": "image-text-to-text",
       "tags": [
@@ -36,8 +36,8 @@
       "author": "Qwen",
       "company": "Qwen (Alibaba)",
       "last_modified": "2026-11-20T06:46:39.000Z",
-      "downloads": 2186989,
-      "likes": 2367,
+      "downloads": 2163463,
+      "likes": 2370,
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -62,8 +62,8 @@
       "author": "Qwen",
       "company": "Qwen (Alibaba)",
       "last_modified": "2026-11-20T06:46:35.000Z",
-      "downloads": 1368481,
-      "likes": 1099,
+      "downloads": 1370797,
+      "likes": 1101,
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -88,7 +88,7 @@
       "author": "Qwen",
       "company": "Qwen (Alibaba)",
       "last_modified": "2026-11-20T06:46:32.000Z",
-      "downloads": 771391,
+      "downloads": 804215,
       "likes": 1567,
       "pipeline_tag": "image-text-to-text",
       "tags": [
@@ -115,7 +115,7 @@
       "author": "Qwen",
       "company": "Qwen (Alibaba)",
       "last_modified": "2026-11-20T06:45:50.000Z",
-      "downloads": 70972,
+      "downloads": 70853,
       "likes": 176,
       "pipeline_tag": "text-generation",
       "tags": [
@@ -145,8 +145,8 @@
       "author": "openai",
       "company": "OpenAI",
       "last_modified": "2026-04-22T16:50:17.000Z",
-      "downloads": 128731,
-      "likes": 1854,
+      "downloads": 130443,
+      "likes": 1858,
       "pipeline_tag": "token-classification",
       "tags": [
         "transformers",
@@ -167,8 +167,8 @@
       "author": "openai",
       "company": "OpenAI",
       "last_modified": "2026-01-14T18:38:05.000Z",
-      "downloads": 45184,
-      "likes": 295,
+      "downloads": 45847,
+      "likes": 296,
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
@@ -196,7 +196,7 @@
       "author": "openai",
       "company": "OpenAI",
       "last_modified": "2025-12-12T07:36:26.000Z",
-      "downloads": 1703,
+      "downloads": 1718,
       "likes": 221,
       "pipeline_tag": "text-generation",
       "tags": [
@@ -218,8 +218,8 @@
       "author": "openai",
       "company": "OpenAI",
       "last_modified": "2025-10-29T11:13:59.000Z",
-      "downloads": 23086,
-      "likes": 129,
+      "downloads": 23252,
+      "likes": 130,
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
@@ -247,8 +247,8 @@
       "author": "openai",
       "company": "OpenAI",
       "last_modified": "2025-08-26T17:25:47.000Z",
-      "downloads": 4996880,
-      "likes": 5368,
+      "downloads": 5058523,
+      "likes": 5378,
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
@@ -278,8 +278,8 @@
       "author": "google",
       "company": "Google (Gemini)",
       "last_modified": "2026-11-27T07:27:25.000Z",
-      "downloads": 331276,
-      "likes": 1047,
+      "downloads": 325641,
+      "likes": 1049,
       "pipeline_tag": "time-series-forecasting",
       "tags": [
         "safetensors",
@@ -300,8 +300,8 @@
       "author": "google",
       "company": "Google (Gemini)",
       "last_modified": "2026-11-16T10:03:36.000Z",
-      "downloads": 432204,
-      "likes": 1353,
+      "downloads": 391995,
+      "likes": 1354,
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -325,8 +325,8 @@
       "author": "google",
       "company": "Google (Gemini)",
       "last_modified": "2026-11-03T16:13:15.000Z",
-      "downloads": 3873214,
-      "likes": 1994,
+      "downloads": 3865063,
+      "likes": 2009,
       "pipeline_tag": "any-to-any",
       "tags": [
         "transformers",
@@ -351,8 +351,8 @@
       "author": "google",
       "company": "Google (Gemini)",
       "last_modified": "2026-11-03T16:10:47.000Z",
-      "downloads": 369947,
-      "likes": 532,
+      "downloads": 369794,
+      "likes": 534,
       "pipeline_tag": "any-to-any",
       "tags": [
         "transformers",
@@ -372,8 +372,8 @@
       "author": "google",
       "company": "Google (Gemini)",
       "last_modified": "2026-11-03T16:10:29.000Z",
-      "downloads": 2360874,
-      "likes": 1183,
+      "downloads": 2389324,
+      "likes": 1185,
       "pipeline_tag": "any-to-any",
       "tags": [
         "transformers",
@@ -417,7 +417,7 @@
       "author": "bytedance-research",
       "company": "ByteDance",
       "last_modified": "2026-05-28T06:25:28.000Z",
-      "downloads": 355,
+      "downloads": 359,
       "likes": 1069,
       "pipeline_tag": "any-to-any",
       "tags": [
@@ -445,7 +445,7 @@
       "author": "bytedance-research",
       "company": "ByteDance",
       "last_modified": "2026-05-25T07:50:42.000Z",
-      "downloads": 47,
+      "downloads": 46,
       "likes": 8,
       "pipeline_tag": "",
       "tags": [
@@ -464,7 +464,7 @@
       "author": "bytedance-research",
       "company": "ByteDance",
       "last_modified": "2026-05-25T07:50:01.000Z",
-      "downloads": 40,
+      "downloads": 41,
       "likes": 2,
       "pipeline_tag": "",
       "tags": [
@@ -483,7 +483,7 @@
       "author": "bytedance-research",
       "company": "ByteDance",
       "last_modified": "2026-05-25T07:49:09.000Z",
-      "downloads": 52,
+      "downloads": 55,
       "likes": 4,
       "pipeline_tag": "",
       "tags": [
@@ -504,7 +504,7 @@
       "author": "meta-llama",
       "company": "Meta",
       "last_modified": "2025-11-12T21:27:00.000Z",
-      "downloads": 15386,
+      "downloads": 16378,
       "likes": 438,
       "pipeline_tag": "text-classification",
       "tags": [
@@ -533,8 +533,8 @@
       "author": "meta-llama",
       "company": "Meta",
       "last_modified": "2025-06-18T23:49:51.000Z",
-      "downloads": 521975,
-      "likes": 6872,
+      "downloads": 530717,
+      "likes": 6953,
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
@@ -564,7 +564,7 @@
       "author": "meta-llama",
       "company": "Meta",
       "last_modified": "2025-06-18T23:49:26.000Z",
-      "downloads": 51606,
+      "downloads": 51442,
       "likes": 1537,
       "pipeline_tag": "text-generation",
       "tags": [
@@ -597,8 +597,8 @@
       "author": "meta-llama",
       "company": "Meta",
       "last_modified": "2025-05-22T23:46:12.000Z",
-      "downloads": 19241,
-      "likes": 532,
+      "downloads": 19555,
+      "likes": 533,
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -643,7 +643,7 @@
       "author": "meta-llama",
       "company": "Meta",
       "last_modified": "2025-05-22T23:46:03.000Z",
-      "downloads": 9819,
+      "downloads": 8539,
       "likes": 188,
       "pipeline_tag": "image-text-to-text",
       "tags": [
@@ -692,8 +692,8 @@
       "author": "deepseek-ai",
       "company": "DeepSeek",
       "last_modified": "2026-11-10T02:22:56.000Z",
-      "downloads": 553656,
-      "likes": 6891,
+      "downloads": 553882,
+      "likes": 6989,
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -720,8 +720,8 @@
       "author": "deepseek-ai",
       "company": "DeepSeek",
       "last_modified": "2026-10-16T09:27:28.000Z",
-      "downloads": 804254,
-      "likes": 5137,
+      "downloads": 726082,
+      "likes": 5145,
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -749,8 +749,8 @@
       "author": "deepseek-ai",
       "company": "DeepSeek",
       "last_modified": "2026-09-01T09:22:10.000Z",
-      "downloads": 26913,
-      "likes": 972,
+      "downloads": 24034,
+      "likes": 973,
       "pipeline_tag": "image-text-to-text",
       "tags": [
         "transformers",
@@ -775,8 +775,8 @@
       "author": "deepseek-ai",
       "company": "DeepSeek",
       "last_modified": "2026-08-13T16:28:28.000Z",
-      "downloads": 39279,
-      "likes": 927,
+      "downloads": 37833,
+      "likes": 928,
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
@@ -800,8 +800,8 @@
       "author": "deepseek-ai",
       "company": "DeepSeek",
       "last_modified": "2026-08-01T03:07:41.000Z",
-      "downloads": 859335,
-      "likes": 4125,
+      "downloads": 899279,
+      "likes": 4126,
       "pipeline_tag": "text-generation",
       "tags": [
         "transformers",
@@ -825,11 +825,42 @@
   ],
   "Mistral": [
     {
+      "model_id": "mistralai/Mistral-Multimodal-Embed-1B",
+      "author": "mistralai",
+      "company": "Mistral",
+      "last_modified": "2026-11-30T13:59:18.000Z",
+      "downloads": 28,
+      "likes": 82,
+      "pipeline_tag": "feature-extraction",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "mistral_contrastive",
+        "video-text-retrieval",
+        "text-to-video-retrieval",
+        "image-text-retrieval",
+        "zero-shot-classification",
+        "contrastive",
+        "embeddings",
+        "multilingual",
+        "custom_code",
+        "feature-extraction",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "capabilities": [
+        "Code",
+        "Multilingual",
+        "Video"
+      ]
+    },
+    {
       "model_id": "mistralai/Mistral-Small-4-119B-2603-eagle",
       "author": "mistralai",
       "company": "Mistral",
       "last_modified": "2026-11-24T10:24:20.000Z",
-      "downloads": 559,
+      "downloads": 502,
       "likes": 80,
       "pipeline_tag": "",
       "tags": [
@@ -872,7 +903,7 @@
       "author": "mistralai",
       "company": "Mistral",
       "last_modified": "2026-11-24T10:23:58.000Z",
-      "downloads": 182,
+      "downloads": 185,
       "likes": 182,
       "pipeline_tag": "",
       "tags": [
@@ -889,8 +920,8 @@
       "author": "mistralai",
       "company": "Mistral",
       "last_modified": "2026-11-24T10:23:48.000Z",
-      "downloads": 693,
-      "likes": 236,
+      "downloads": 799,
+      "likes": 237,
       "pipeline_tag": "",
       "tags": [
         "vllm",
@@ -908,7 +939,7 @@
       "author": "mistralai",
       "company": "Mistral",
       "last_modified": "2026-11-24T10:23:13.000Z",
-      "downloads": 6069,
+      "downloads": 6052,
       "likes": 97,
       "pipeline_tag": "",
       "tags": [
@@ -928,35 +959,6 @@
         "ar",
         "base_model:mistralai/Mistral-Large-3-675B-Base-2512",
         "base_model:finetune:mistralai/Mistral-Large-3-675B-Base-2512",
-        "license:apache-2.0",
-        "region:us"
-      ],
-      "capabilities": [
-        "Multilingual"
-      ]
-    },
-    {
-      "model_id": "mistralai/Mistral-Large-3-675B-Instruct-2512-Eagle",
-      "author": "mistralai",
-      "company": "Mistral",
-      "last_modified": "2026-11-24T10:23:04.000Z",
-      "downloads": 289,
-      "likes": 43,
-      "pipeline_tag": "",
-      "tags": [
-        "vllm",
-        "mistral-common",
-        "en",
-        "fr",
-        "es",
-        "de",
-        "it",
-        "pt",
-        "nl",
-        "zh",
-        "ja",
-        "ko",
-        "ar",
         "license:apache-2.0",
         "region:us"
       ],
