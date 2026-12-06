@@ -5564,5 +5564,14 @@
       "windows"
     ],
     "created_at": "2026-09-23T16:22:35Z"
+  },
+  "Niko1221/Strata": {
+    "first_seen": "2026-12-06",
+    "stars": 53203,
+    "summary": "Strata lets you run powerful AI models locally on your computer for chatting, coding, and image work without relying on cloud services or subscriptions. It's free, open-source, and works with minimal hardware, giving you privacy and control while keeping your data entirely yours.",
+    "image": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/thinking-machines.png",
+    "language": "C++",
+    "topics": [],
+    "created_at": "2026-09-24T16:40:20Z"
   }
 }
