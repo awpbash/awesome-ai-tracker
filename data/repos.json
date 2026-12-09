@@ -5573,5 +5573,40 @@
     "language": "C++",
     "topics": [],
     "created_at": "2026-09-24T16:40:20Z"
+  },
+  "hindsightai/hindsight": {
+    "first_seen": "2026-12-09",
+    "stars": 68322,
+    "summary": "Hindsight is an agent memory system that makes AI agents genuinely learn and improve over time, rather than just replaying conversation history—delivering state-of-the-art performance on long-term memory tasks without the limitations of RAG or knowledge graphs. With a simple two-line integration, you can give your agents persistent, intelligent memory that actually evolves and gets smarter with every interaction.",
+    "image": "https://raw.githubusercontent.com/hindsightai/hindsight/main/./hindsight-docs/static/img/hindsight-github-banner.png",
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai-memory",
+      "memory"
+    ],
+    "created_at": "2025-10-30T11:49:48Z"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "first_seen": "2026-12-09",
+    "stars": 41772,
+    "summary": "DSH Go brings DeepSeek AI to your pocket with a delightful mobile app (Android available now, iOS coming soon) that lets you chat with AI assistants featuring adorable animated companions who code alongside you. It's the perfect blend of productivity and personality — your AI assistant celebrates when tasks are done and even appears on your home screen to keep you company while you work.",
+    "image": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/hero-zh-light.webp",
+    "language": "Dart",
+    "topics": [
+      "ai-agent",
+      "android",
+      "android-app",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "dsh-tui",
+      "flutter",
+      "llm"
+    ],
+    "created_at": "2026-10-25T08:09:52Z"
   }
 }
