@@ -5642,5 +5642,35 @@
       "openai-api"
     ],
     "created_at": "2022-03-11T02:08:53Z"
+  },
+  "BaaRai/ARTEX": {
+    "first_seen": "2026-12-21",
+    "stars": 48519,
+    "summary": "ARTEX is an autonomous penetration testing platform where AI agents plan and execute real security tests while keeping auditable records of every finding tied to actual HTTP traffic and evidence. If you're tired of manual pentesting or want security automation with full transparency and control, ARTEX brings self-hosted, model-agnostic offensive security that respects your scope and budget constraints.",
+    "image": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/tasks.png",
+    "language": "Go",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "artex",
+      "autonomous-agents",
+      "bug-bounty",
+      "docker",
+      "golang",
+      "linux",
+      "llm",
+      "mcp",
+      "nextjs",
+      "penetration-testing",
+      "pentest",
+      "postgresql",
+      "rea",
+      "red-team",
+      "security",
+      "security-automation",
+      "sqlite",
+      "typescript"
+    ],
+    "created_at": "2026-10-08T21:14:39Z"
   }
 }
