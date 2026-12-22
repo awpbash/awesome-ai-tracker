@@ -5672,5 +5672,34 @@
       "typescript"
     ],
     "created_at": "2026-10-08T21:14:39Z"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "first_seen": "2026-12-22",
+    "stars": 166897,
+    "summary": "UI UX Pro Max is an AI-powered design intelligence tool that helps developers build professional, consistent UI/UX across multiple platforms and frameworks with 194 reasoning rules and 80 searchable UI styles. Whether you're crafting web apps, mobile interfaces, or cross-platform designs, this skill accelerates your design decisions and keeps your projects looking polished and cohesive.",
+    "image": "https://star-history.dera.page/svg?repos=nextlevelbuilder/ui-ux-pro-max-skill&type=Date",
+    "language": "Python",
+    "topics": [
+      "ai-skills",
+      "antigravity",
+      "claude",
+      "claude-code",
+      "codex",
+      "command-line",
+      "copilot",
+      "cursor-ai",
+      "html5",
+      "kiro",
+      "landing-page",
+      "mobile-ui",
+      "qoder",
+      "react",
+      "tailwindcss",
+      "trae",
+      "ui-design",
+      "uikit",
+      "windsurf-ai"
+    ],
+    "created_at": "2025-11-30T11:36:31Z"
   }
 }
