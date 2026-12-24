@@ -5701,5 +5701,23 @@
       "windsurf-ai"
     ],
     "created_at": "2025-11-30T11:36:31Z"
+  },
+  "pingdotgg/t3code": {
+    "first_seen": "2026-12-24",
+    "stars": 110540,
+    "summary": "T3 Code is an open-source control plane that unifies all your coding agents (Claude, Codex, OpenAI, Grok, etc.) into one blazingly-fast interface across desktop, web, and mobile. Start a coding thread on your computer and approve each step from your phone—no token reselling, built-in Git workflows, and full source code control so you can fork and customize it however you want.",
+    "image": "https://raw.githubusercontent.com/pingdotgg/t3code/main/./.github/readme/hero.webp",
+    "language": "TypeScript",
+    "topics": [
+      "agent-orchestration",
+      "agents",
+      "ai",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "code",
+      "vibe-coding"
+    ],
+    "created_at": "2026-02-08T23:46:22Z"
   }
 }
