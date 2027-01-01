@@ -4,7 +4,7 @@
 
 **A daily-updated, auto-curated awesome list of the hottest AI/ML repos on GitHub.**
 
-![Last Update](https://img.shields.io/badge/last_update-2026--12--31-brightgreen?style=flat-square)
+![Last Update](https://img.shields.io/badge/last_update-2027--01--01-brightgreen?style=flat-square)
 ![AI Powered](https://img.shields.io/badge/summaries-Claude_Haiku-blueviolet?style=flat-square)
 ![Automation](https://img.shields.io/badge/updates-daily_via_Actions-orange?style=flat-square)
 
@@ -28,12 +28,12 @@ An LLM reads each repo and writes a plain-English summary so you can decide what
 
 ---
 
-## 🔥 Today's Top Picks (2026-12-31)
+## 🔥 Today's Top Picks (2027-01-01)
 
-- <a href="https://github.com/wrong-nebula/sculta"><img src="https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_quad_views.png" width="70" align="left" alt="wrong-nebula/sculta" /></a> **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 43.0k 🆕 `Rust` · 📅 2026-12-02<br/>Sculta transforms text descriptions into production-ready 3D CAD models in seconds—perfect for AI agents that need to design and iterate without touching Blender or waiting for GPU renders. It's lightweight, purpose-built for language models with built-in validation that catches errors before they become problems, and achieves 95.5% task success compared to traditional APIs while using 3.5× fewer tokens.
+- <a href="https://github.com/DavidHDev/react-bits"><img src="https://repobeats.axiom.co/api/embed/b1bf4dc0226458617adbdbf5586f2df953eb0922.svg 'Repobeats analytics image'" width="70" align="left" alt="DavidHDev/react-bits" /></a> **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** ⭐ 56.3k `JavaScript` · 📅 2024-08-06<br/>React Bits gives you 220+ free animated components and backgrounds to make your React websites unforgettable, with live demos and your choice of JavaScript/TypeScript plus CSS or Tailwind styling. Whether you're building from scratch or letting AI agents do the heavy lifting, you get production-ready animations that'll make your site stand out without the design headache.
 
 
-> **[See all 1 repos →](daily/2026-12-31.md)**
+> **[See all 1 repos →](daily/2027-01-01.md)**
 
 ---
 
@@ -49,33 +49,33 @@ An LLM reads each repo and writes a plain-English summary so you can decide what
 
 | Model | ⬇️ Downloads | ❤️ Likes | Capabilities |
 |-------|-------------|---------|--------------|
-| [Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | 564,596 | 1192 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 620,206 | 12618 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [Qwen2-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct) | 854,409 | 532 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) | 877,531 | 2349 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [Qwen3.5-27B](https://huggingface.co/Qwen/Qwen3.5-27B) | 1.4M | 1103 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | 582,644 | 1194 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 657,885 | 12768 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [Qwen2-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct) | 833,467 | 533 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) | 799,343 | 2349 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [Qwen3.5-27B](https://huggingface.co/Qwen/Qwen3.5-27B) | 1.4M | 1104 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
 
 ### OpenAI
 > Latest: **privacy-filter**, **gpt-oss-safeguard**, **circuit-sparsity**
 
 | Model | ⬇️ Downloads | ❤️ Likes | Capabilities |
 |-------|-------------|---------|--------------|
-| [privacy-filter](https://huggingface.co/openai/privacy-filter) | 127,731 | 1873 | ➖ Text ➖ Code ➖ Vision ➖ Multilingual |
-| [gpt-oss-safeguard-20b](https://huggingface.co/openai/gpt-oss-safeguard-20b) | 45,032 | 291 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [privacy-filter](https://huggingface.co/openai/privacy-filter) | 107,532 | 1875 | ➖ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [gpt-oss-safeguard-20b](https://huggingface.co/openai/gpt-oss-safeguard-20b) | 44,140 | 291 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
 | [circuit-sparsity](https://huggingface.co/openai/circuit-sparsity) | 3,526 | 208 | ✅ Text ✅ Code ➖ Vision ➖ Multilingual |
-| [gpt-oss-safeguard-120b](https://huggingface.co/openai/gpt-oss-safeguard-120b) | 18,655 | 121 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
-| [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) | 4.5M | 5407 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [gpt-oss-safeguard-120b](https://huggingface.co/openai/gpt-oss-safeguard-120b) | 18,299 | 121 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) | 4.3M | 5412 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
 
 ### Google (Gemini)
 > Latest: **gnm-v4**, **embeddinggemma-biomed**, **glr-v4**
 
 | Model | ⬇️ Downloads | ❤️ Likes | Capabilities |
 |-------|-------------|---------|--------------|
-| [gnm-v4](https://huggingface.co/google/gnm-v4) | 0 | 204 | ➖ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [embeddinggemma-biomed](https://huggingface.co/google/embeddinggemma-biomed) | 2,903 | 504 | ➖ Text ➖ Code ✅ Vision ✅ Multilingual |
-| [glr-v4](https://huggingface.co/google/glr-v4) | 162,275 | 47 | ➖ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [gmr-v4](https://huggingface.co/google/gmr-v4) | 257,752 | 217 | ➖ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [gnm-expression-mapper-v4](https://huggingface.co/google/gnm-expression-mapper-v4) | 14,225 | 18 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [gnm-v4](https://huggingface.co/google/gnm-v4) | 0 | 208 | ➖ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [embeddinggemma-biomed](https://huggingface.co/google/embeddinggemma-biomed) | 3,003 | 507 | ➖ Text ➖ Code ✅ Vision ✅ Multilingual |
+| [glr-v4](https://huggingface.co/google/glr-v4) | 182,313 | 47 | ➖ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [gmr-v4](https://huggingface.co/google/gmr-v4) | 289,948 | 217 | ➖ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [gnm-expression-mapper-v4](https://huggingface.co/google/gnm-expression-mapper-v4) | 15,149 | 19 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
 
 ### ByteDance
 > Latest: **GRN**, **Lance**, **Valley3**
@@ -83,49 +83,60 @@ An LLM reads each repo and writes a plain-English summary so you can decide what
 | Model | ⬇️ Downloads | ❤️ Likes | Capabilities |
 |-------|-------------|---------|--------------|
 | [GRN](https://huggingface.co/bytedance-research/GRN) | 0 | 27 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
-| [Lance](https://huggingface.co/bytedance-research/Lance) | 619 | 1046 | ➖ Text ➖ Code ➖ Vision ➖ Multilingual · Video · Image Gen |
-| [Valley3-8B-Think](https://huggingface.co/bytedance-research/Valley3-8B-Think) | 55 | 8 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [Lance](https://huggingface.co/bytedance-research/Lance) | 683 | 1046 | ➖ Text ➖ Code ➖ Vision ➖ Multilingual · Video · Image Gen |
+| [Valley3-8B-Think](https://huggingface.co/bytedance-research/Valley3-8B-Think) | 56 | 8 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
 | [Valley3-32B-Think](https://huggingface.co/bytedance-research/Valley3-32B-Think) | 60 | 2 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
-| [Valley3-8B-Instruct](https://huggingface.co/bytedance-research/Valley3-8B-Instruct) | 85 | 4 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [Valley3-8B-Instruct](https://huggingface.co/bytedance-research/Valley3-8B-Instruct) | 83 | 4 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
 
 ### Meta
 > Latest: **Prompt-Guard**, **Meta-Llama-3**, **Llama-4-Maverick**
 
 | Model | ⬇️ Downloads | ❤️ Likes | Capabilities |
 |-------|-------------|---------|--------------|
-| [Prompt-Guard-86M](https://huggingface.co/meta-llama/Prompt-Guard-86M) | 40,315 | 446 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
-| [Meta-Llama-3-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) | 390,793 | 8590 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
-| [Meta-Llama-3-70B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-70B-Instruct) | 22,816 | 1535 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
-| [Llama-4-Maverick-17B-128E-Instruct](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct) | 14,099 | 542 | ✅ Text ➖ Code ✅ Vision ✅ Multilingual |
-| [Llama-4-Maverick-17B-128E-Instruct-FP8](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8) | 5,852 | 188 | ✅ Text ➖ Code ✅ Vision ✅ Multilingual |
+| [Prompt-Guard-86M](https://huggingface.co/meta-llama/Prompt-Guard-86M) | 39,261 | 446 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [Meta-Llama-3-8B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct) | 379,067 | 8647 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [Meta-Llama-3-70B-Instruct](https://huggingface.co/meta-llama/Meta-Llama-3-70B-Instruct) | 21,356 | 1535 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [Llama-4-Maverick-17B-128E-Instruct](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct) | 13,891 | 542 | ✅ Text ➖ Code ✅ Vision ✅ Multilingual |
+| [Llama-4-Maverick-17B-128E-Instruct-FP8](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8) | 5,428 | 188 | ✅ Text ➖ Code ✅ Vision ✅ Multilingual |
 
 ### DeepSeek
 > Latest: **DeepSeek-V4.1-Flash-1214**, **DeepSeek-V4.1-Flash-1017**, **DeepSeek-V4.1-Flash**
 
 | Model | ⬇️ Downloads | ❤️ Likes | Capabilities |
 |-------|-------------|---------|--------------|
-| [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 268,634 | 5720 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | 378,571 | 6123 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | 809,988 | 5297 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [DeepSeek-V4-Flash-Vision-Exp](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp) | 40,221 | 911 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
-| [DeepSeek-V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813) | 36,637 | 883 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
+| [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 289,252 | 5768 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | 357,827 | 6124 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) | 789,706 | 5307 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [DeepSeek-V4-Flash-Vision-Exp](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp) | 39,532 | 910 | ✅ Text ➖ Code ✅ Vision ➖ Multilingual |
+| [DeepSeek-V4-Pro-0813](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813) | 35,132 | 882 | ✅ Text ➖ Code ➖ Vision ➖ Multilingual |
 
 ### Mistral
 > Latest: **NemoChonk-Nano**, **NemoChonk-Flash**, **Voxtral-Mini**
 
 | Model | ⬇️ Downloads | ❤️ Likes | Capabilities |
 |-------|-------------|---------|--------------|
-| [NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 60,383 | 3293 | ✅ Text ➖ Code ✅ Vision ✅ Multilingual |
-| [NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) | 14,269 | 1204 | ✅ Text ➖ Code ✅ Vision ✅ Multilingual |
+| [NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 66,182 | 3331 | ✅ Text ➖ Code ✅ Vision ✅ Multilingual |
+| [NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) | 15,606 | 1211 | ✅ Text ➖ Code ✅ Vision ✅ Multilingual |
 | [Voxtral-Mini-4B-Realtime-2602](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602) | 1.6M | 1065 | ➖ Text ➖ Code ➖ Vision ✅ Multilingual · Audio |
-| [Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 30,336 | 924 | ➖ Text ✅ Code ➖ Vision ✅ Multilingual · Video |
-| [Voxtral-Mini-4B-Realtime-Arabic](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic) | 4,788 | 64 | ➖ Text ➖ Code ➖ Vision ➖ Multilingual · Audio |
+| [Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 26,701 | 924 | ➖ Text ✅ Code ➖ Vision ✅ Multilingual · Video |
+| [Voxtral-Mini-4B-Realtime-Arabic](https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic) | 4,665 | 64 | ➖ Text ➖ Code ➖ Vision ➖ Multilingual · Audio |
 
 </details>
 
 ---
 
 <!-- CHANGELOG -->
+<details>
+<summary><strong>📜 Full Changelog</strong> (click to expand)</summary>
+
+## 🔥 2027-01-01 — 1 new repos
+
+**📈 Trending Today**
+
+**✨ Other AI/ML**
+- **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** ⭐ 56.3k · 📅 2024-08-06 — React Bits gives you 220+ free animated components and backgrounds to make your React websites unforgettable, with...
+
+> [Full details →](daily/2027-01-01.md)
 <details>
 <summary><strong>📜 Full Changelog</strong> (click to expand)</summary>
 
@@ -3244,6 +3255,17 @@ No new repos today.
 **How it works:** GitHub Actions runs daily → discovers trending + new repos → Claude Haiku writes summaries → auto-commits
 
 Made with ❤️ and [Claude](https://claude.ai) | [How to set up your own](SETUP.md) | [Contributing](CONTRIBUTING.md)
+
+</div>
+
+</details>
+---
+
+<div align="center">
+
+**How it works:** GitHub Actions runs daily → discovers trending + new repos → Claude Haiku writes summaries → auto-commits
+
+Made with Github Actions and [Claude](https://claude.ai) | [How to set up your own](SETUP.md) | [Contributing](CONTRIBUTING.md)
 
 </div>
 

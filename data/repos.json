@@ -5737,5 +5737,31 @@
       "step"
     ],
     "created_at": "2026-12-02T18:09:07Z"
+  },
+  "DavidHDev/react-bits": {
+    "first_seen": "2027-01-01",
+    "stars": 56333,
+    "summary": "React Bits gives you 220+ free animated components and backgrounds to make your React websites unforgettable, with live demos and your choice of JavaScript/TypeScript plus CSS or Tailwind styling. Whether you're building from scratch or letting AI agents do the heavy lifting, you get production-ready animations that'll make your site stand out without the design headache.",
+    "image": "https://repobeats.axiom.co/api/embed/b1bf4dc0226458617adbdbf5586f2df953eb0922.svg 'Repobeats analytics image'",
+    "language": "JavaScript",
+    "topics": [
+      "3d",
+      "animations",
+      "component-library",
+      "components",
+      "components-library",
+      "components-react",
+      "css-animations",
+      "javascript",
+      "react",
+      "react-components",
+      "reactjs",
+      "tailwind",
+      "tailwindcss",
+      "ui-components",
+      "ui-library",
+      "web"
+    ],
+    "created_at": "2024-08-06T06:54:54Z"
   }
 }
